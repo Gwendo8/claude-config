@@ -18,6 +18,7 @@ Format : - date | projet | mots-clés | ce qui s'est passé
 - 2026-11-22 | Mijote | tests, données de test, supposition | test écrit avec la donnée `skyr` prise pour une idée de plat d'après son nom, alors que c'était un aliment ; test en échec, corrigé après lecture des données du fichier
 
 ## Base de données
+- 2026-11-30 | platine | migration, base locale, actions de l'utilisatrice | Ajouté une migration (renommage des tables d'import) sans dire à l'utilisatrice de lancer `npm run db:migrate` sur sa base locale, que je n'ai pas le droit de toucher : la page d'import a affiché « Impossible de charger » ; à chaque migration, lui donner la commande dans le compte rendu
 
 ## Code
 - 2026-11-28 | serveur-maison (déploiement continu) | droits, chemin non testé, bash -e | deux erreurs dans mes propres scripts de déploiement, vues seulement au premier vrai lancement : fichier `.env` rendu lisible au robot sans ouvrir son dossier ; vérification qui lisait un fichier absent en prod (le script en `bash -e` s'arrêtait). Avant de livrer un script de déploiement, le jouer sous le vrai compte (`runuser -u github`) et dans chaque environnement (dev ET prod).
