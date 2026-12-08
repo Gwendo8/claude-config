@@ -7,3 +7,4 @@
 - [Panne YouTube Music](panne-youtube-music.md) — recherche « Musique » en panne : mettre youtubei.js à jour sur le Mac, commit, déployer (jamais npm i sur le serveur)
 - [Import Spotify : on garde le CSV](import-spotify-reste-csv.md) — API Spotify écartée (pas de Premium, 5 utilisateurs max), confirmé le 2026-11-28
 - [Import Apple Music par raccourci](import-apple-music-raccourci.md) — fait et essayé avec succès le 2026-11-30 : raccourci iPhone, format titre|artistes|album|m:ss vérifié, nom saisi dans Platine (option A)
+- [Suivi cache iPhone et guide](suivi-cache-iphone-guide.md) — 2026-12-09 : vérifier version 08/12 sur l'iPhone, puis étape du guide Proxmox sur le cache Cloudflare
