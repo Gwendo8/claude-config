@@ -1,15 +1,15 @@
 ---
 name: suivi-cache-iphone-guide
-description: "À reprendre le 2026-12-09 — vérifier que l'iPhone affiche la version du 08/12, puis écrire l'étape « mises à jour qui n'arrivent pas » du guide Proxmox"
+description: "Cache Cloudflare de sw.js corrigé et confirmé le 2026-12-09 ; reste à écrire l'étape correspondante du guide Proxmox"
 metadata:
   node_type: memory
   type: project
   originSessionId: 5517e9c2-aa5b-4b07-8086-d84ad55ddb08
-  modified: 2026-12-08T21:55:12.426Z
+  modified: 2026-12-09T22:23:14.854Z
 ---
 
-Le 2026-12-08, l'appli prod sur l'iPhone restait sur « Version … 03/12 » alors que la prod servait `96497a5 · 08/12/2026 22:50` (vérifié par curl). Cause trouvée : Cloudflare gardait `sw.js` 4 h (`max-age=14400`). Corrigé le même soir : Caddyfile du site (commit `96497a5`, `no-cache` sauf `assets/`), réglage Cloudflare « Browser Cache TTL → Respect Existing Headers » (fait par l'utilisatrice), purge de `/sw.js`. L'iPhone gardait encore sa copie ; décision de l'utilisatrice (2026-12-08) : attendre le lendemain.
+Correction du cache de `sw.js` (Caddyfile `no-cache` + Cloudflare « Respect Existing Headers ») confirmée par l'utilisatrice le 2026-12-09 : deux déploiements rapprochés, la nouvelle version (`f453787`) est arrivée tout de suite sur l'iPhone, en dev et en prod. Le détail du piège est dans PROJET.md, section « Pièges ».
 
-**Why:** savoir si la correction suffit avant de documenter.
+**Why:** elle a demandé (2026-12-08) d'ajouter ce piège au guide Proxmox, une fois la correction confirmée.
 
-**How to apply:** au début de la conversation suivante, demander si l'iPhone affiche 08/12. Si oui : écrire l'étape du guide Proxmox (`~/Documents/serveur-maison/guide-proxmox/web/guide-proxmox.html`, après « Déploiement continu ») et une ligne dans `NOTES-SERVEUR.md` (réglage Cloudflare), avec ses captures (page Configuration, bloc Purge Cache). Si non : diagnostic avec l'inspecteur web de Safari (iPhone branché au Mac), piste possible : mise à jour qui échoue à s'installer.
+**How to apply:** reste à faire, si elle le confirme : l'étape « Mises à jour qui n'arrivent pas sur le téléphone » du guide Proxmox (`~/Documents/serveur-maison/guide-proxmox/web/guide-proxmox.html`, après « Déploiement continu ») et une ligne dans `NOTES-SERVEUR.md` (réglage Cloudflare), avec ses captures (page Configuration avec Browser Cache TTL, bloc Purge Cache).
