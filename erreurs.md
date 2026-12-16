@@ -8,6 +8,7 @@ Format : - date | projet | mots-clés | ce qui s'est passé
 
 
 ## Tests et vérifications
+- 2026-12-16 | platine | tests, échec, git stash, migration | Un ✘ dans un résultat Playwright : j'ai mis mes changements de côté (git stash) pour rejouer « sans eux » sans avoir lu le test (marqué test.fail, échec attendu) ; en plus la base de test avait déjà la nouvelle migration, donc l'ancien code ne pouvait pas tourner. Lire le test en échec avant d'agir, et ne pas comparer avec l'ancien code après une migration.
 - 2026-12-14 | Minuit | vérification visuelle, livraison | 3 maquettes annoncées avant de les avoir vues (navigateur bloqué) : la capture a ensuite montré deux étiquettes qui se chevauchent en version ordinateur. Obtenir le moyen de vérifier avant d'annoncer, pas après.
 - 2026-11-26 | serveur-maison (Proxmox) | vérification, pgrep, attente | attendu la fin d'une construction Docker avec `pgrep -f "docker compose build"` lancé par SSH : la commande se trouvait elle-même (le texte cherché est dans sa propre ligne de commande), donc « encore en cours » alors que c'était fini ; deux fois le même jour (ma boucle de suivi bloquée). Attendre un processus par son PID ou par un fichier témoin, pas par pgrep -f sur un texte présent dans la commande.
 
@@ -17,6 +18,7 @@ Format : - date | projet | mots-clés | ce qui s'est passé
 - 2026-11-13 | platine | tests, suppression de fonctionnalité, oubli | En retirant Jamendo, j'ai oublié son test e2e, qui échouait ensuite ; en retirant une fonctionnalité, chercher aussi ses tests (y compris e2e) et les retirer.
 - 2026-11-13 | platine | tests, commit, enchaînement | J'ai enchaîné `npm test ; git commit` avec « ; » : un test (instable, sans lien) a échoué et le commit est parti quand même ; enchaîner avec « && » ou vérifier le résultat des tests avant de commiter.
 - 2026-11-22 | Mijote | tests, données de test, supposition | test écrit avec la donnée `skyr` prise pour une idée de plat d'après son nom, alors que c'était un aliment ; test en échec, corrigé après lecture des données du fichier
+- 2026-12-16 | platine | mesure, fichier de session, ls -t | Pour mesurer le contexte de la conversation, j'ai pris le fichier de session le plus récent (`ls -t | head -1`) : c'était celui d'une autre conversation ouverte en même temps ; chiffre annoncé (200 000) faux, vu au test du hook. Prendre le fichier par l'identifiant de la session, pas par la date.
 
 ## Base de données
 - 2026-11-30 | platine | migration, base locale, actions de l'utilisatrice | Ajouté une migration (renommage des tables d'import) sans dire à l'utilisatrice de lancer `npm run db:migrate` sur sa base locale, que je n'ai pas le droit de toucher : la page d'import a affiché « Impossible de charger » ; à chaque migration, lui donner la commande dans le compte rendu
@@ -31,7 +33,6 @@ Format : - date | projet | mots-clés | ce qui s'est passé
 - 2026-11-16 | Platine | navigation, retour, ordinateur | flèche « Retour » des pages album/artiste/titre cachée sur ordinateur en supposant que le menu latéral suffisait ; il ne ramène pas à la liste d'où l'on vient, les collègues devaient recliquer « Catalogue »
 - 2026-11-18 | platine | CSS, animation, rotate, transform | Esquisse du vinyle : décalage (transform) et rotation animée (propriété rotate) sur le même élément, la rotation faisait tourner le décalage et le disque partait dans la mauvaise direction ; corrigé seul via la capture. Mettre le décalage sur un cadre et la rotation sur l'élément intérieur.
 - 2026-11-19 | Platine | react, key, fournisseur, provider, remise à zéro | Pour vider les données d'un fournisseur au changement de compte, j'ai mis key={user.id} sur un composant qui enveloppait toute l'appli : tout (lecteur compris) se démontait dès que la connexion se résolvait, 6 tests ont échoué ; trouvée par les tests avant le commit. Pour remettre un état à zéro sans démonter les enfants, mémoriser l'id du compte dans un état et vider les données dans le fournisseur, sans key sur les enfants.
-- 2026-12-08 | platine | règle trop large, cas limites | essai de teinte « anthracite » : la règle remplaçait tous les gris des pochettes noir et blanc, même ceux déjà plus clairs ou bleutés, au lieu des seuls gris trop foncés ; repéré sur la capture et corrigé avant de montrer. Vérifier qu'une règle ne touche que les cas visés.
 - 2026-12-16 | platine | CSS, nom de classe, collision | Maquette `playlists-du-mois-formes.html` : classe de section `.sec` alors que le CSS repris d'`apple-music-formes.html` l'utilisait déjà pour les boutons (`.btn.sec`), boutons déformés ; repéré sur la capture et corrigé avant de montrer. Chercher le nom dans le CSS repris avant d'en créer un.
 
 ## Communication et consignes
