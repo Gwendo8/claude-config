@@ -26,6 +26,7 @@ Format : - date | projet | mots-clés | ce qui s'est passé
 - 2026-11-30 | platine | migration, base locale, actions de l'utilisatrice | Ajouté une migration (renommage des tables d'import) sans dire à l'utilisatrice de lancer `npm run db:migrate` sur sa base locale, que je n'ai pas le droit de toucher : la page d'import a affiché « Impossible de charger » ; à chaque migration, lui donner la commande dans le compte rendu
 
 ## Code
+- 2026-12-16 | Mijote | Tailwind, max-[N], point de rupture, largeur | classe `max-[359px]:hidden` écrite pour « jusqu'à 359 px » alors que `max-[N]` veut dire « moins de N px » : l'élément restait visible à 359 px ; vu en vérifiant au navigateur à la largeur limite, corrigé en `max-[360px]`
 - 2026-12-14 | Minuit | CSS, largeur en %, justify-self | cadre téléphone en `width:min(360px,100%)` dans une colonne `justify-self:center` (largeur ajustée au contenu) : le cadre s'écrasait en bande étroite sur petit écran ; repéré sur la capture et corrigé avant de montrer. Donner la largeur au parent centré, pas un % à l'enfant.
 - 2026-11-28 | serveur-maison (déploiement continu) | droits, chemin non testé, bash -e | deux erreurs dans mes propres scripts de déploiement, vues seulement au premier vrai lancement : fichier `.env` rendu lisible au robot sans ouvrir son dossier ; vérification qui lisait un fichier absent en prod (le script en `bash -e` s'arrêtait). Avant de livrer un script de déploiement, le jouer sous le vrai compte (`runuser -u github`) et dans chaque environnement (dev ET prod).
 
