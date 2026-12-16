@@ -6,7 +6,6 @@ Format : - date | projet | mots-clés | ce qui s'est passé
 
 ## Git
 
-- 2026-12-09 | esquisse | git, rebase, hook, commande donnée | J'ai donné une commande `git rebase --root --exec "git commit --amend --reset-author"` dans un projet ia-kit sans `IA_KIT_SYNC_OFF=1` ni réglage préalable de l'adresse : le hook projet-sync a modifié PROJET.md et le rebase s'est arrêté à mi-chemin ; avant de donner une commande git qui crée des commits, penser aux hooks du projet et aux réglages dont elle dépend.
 
 ## Tests et vérifications
 - 2026-12-14 | Minuit | vérification visuelle, livraison | 3 maquettes annoncées avant de les avoir vues (navigateur bloqué) : la capture a ensuite montré deux étiquettes qui se chevauchent en version ordinateur. Obtenir le moyen de vérifier avant d'annoncer, pas après.
