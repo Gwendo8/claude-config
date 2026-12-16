@@ -21,13 +21,14 @@ Format : - date | projet | mots-clés | ce qui s'est passé
 - 2026-12-16 | platine | mesure, fichier de session, ls -t | Pour mesurer le contexte de la conversation, j'ai pris le fichier de session le plus récent (`ls -t | head -1`) : c'était celui d'une autre conversation ouverte en même temps ; chiffre annoncé (200 000) faux, vu au test du hook. Prendre le fichier par l'identifiant de la session, pas par la date.
 
 ## Base de données
+
+- 2026-12-16 | platine | migration, Sequelize, changeColumn | Utilisé `changeColumn` avec `references` pour rendre une colonne facultative sans vérifier le résultat : le NOT NULL est resté et une clé étrangère en double s'ajoutait à chaque passage (base de test) ; contrôler la colonne réelle après chaque migration, et écrire le SQL (`DROP NOT NULL`) pour l'obligation d'une colonne.
 - 2026-11-30 | platine | migration, base locale, actions de l'utilisatrice | Ajouté une migration (renommage des tables d'import) sans dire à l'utilisatrice de lancer `npm run db:migrate` sur sa base locale, que je n'ai pas le droit de toucher : la page d'import a affiché « Impossible de charger » ; à chaque migration, lui donner la commande dans le compte rendu
 
 ## Code
 - 2026-12-14 | Minuit | CSS, largeur en %, justify-self | cadre téléphone en `width:min(360px,100%)` dans une colonne `justify-self:center` (largeur ajustée au contenu) : le cadre s'écrasait en bande étroite sur petit écran ; repéré sur la capture et corrigé avant de montrer. Donner la largeur au parent centré, pas un % à l'enfant.
 - 2026-11-28 | serveur-maison (déploiement continu) | droits, chemin non testé, bash -e | deux erreurs dans mes propres scripts de déploiement, vues seulement au premier vrai lancement : fichier `.env` rendu lisible au robot sans ouvrir son dossier ; vérification qui lisait un fichier absent en prod (le script en `bash -e` s'arrêtait). Avant de livrer un script de déploiement, le jouer sous le vrai compte (`runuser -u github`) et dans chaque environnement (dev ET prod).
 
-- 2026-11-20 | Mijote | transaction, Sequelize | agent back : `inTransaction(async () => …)` sans passer `{ transaction }` aux requêtes, donc transaction inutile (`cacheProducts`), repéré par l'agent suivant.
 - 2026-11-18 | ia | node, nvmrc, version, PATH | Dans les lanceurs hooks/node.sh et .husky/path.sh, j'ai fait passer le Node de Homebrew avant nvm sans regarder le .nvmrc : le pre-commit de Platine a tourné en Node 23.7, la version qui casse ses tests ; quand un script choisit une version d'outil, partir de celle que fixe le projet (.nvmrc).
 - 2026-11-16 | Platine | icône, bouton, interface | le haut-parleur du volume était un simple dessin, pas un bouton : un collègue cliquait pour remettre le son, rien ne se passait (tout pictogramme qui invite au clic doit être un vrai bouton)
 - 2026-11-16 | Platine | navigation, retour, ordinateur | flèche « Retour » des pages album/artiste/titre cachée sur ordinateur en supposant que le menu latéral suffisait ; il ne ramène pas à la liste d'où l'on vient, les collègues devaient recliquer « Catalogue »
