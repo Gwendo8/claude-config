@@ -1,7 +1,7 @@
 ## Le projet
 - [Plugin ia-kit](ia-kit-plugin.md) — projet ia = plugin Claude Code, dépôt public Gwendo8/ia, carte en ligne via GitHub Pages
 - [Plugin lu depuis le dépôt](plugin-charge-depuis-depot.md) — ia-kit portée user, source = dépôt local, propre à chaque machine ; jamais se fier à un cache
-- [Projets perso & hébergement](projets-perso-hebergement.md) — apps faites avec ia-kit = perso (pas pour son employeur), hébergées sur son propre serveur Linux
+- [Projets perso & hébergement](projets-perso-hebergement.md) — apps perso sur son Proxmox (VM dev/prod) ; serveur et déploiement : lire ~/Documents/serveur-maison/NOTES-SERVEUR.md d'abord
 
 ## Façon de construire le plugin
 - [Préfère les commandes](prefere-commandes.md) — commandes plutôt que skills ; skill seulement si le déclenchement automatique est voulu
