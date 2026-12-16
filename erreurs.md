@@ -6,6 +6,7 @@ Format : - date | projet | mots-clés | ce qui s'est passé
 
 ## Git
 
+- 2026-12-16 | portfolio | historique, effacer, sauvegarde | `git filter-branch --index-filter` pour sortir des photos de l'historique a aussi effacé les fichiers du disque (filter-branch remet le dossier de travail à jour), puis `reflog expire` + `gc --prune=now` a détruit la copie git ; récupérées par chance dans /private/tmp. Copier les fichiers à part avant toute réécriture d'historique, et vérifier le disque avant de purger.
 
 ## Tests et vérifications
 - 2026-12-16 | platine | tests, échec, git stash, migration | Un ✘ dans un résultat Playwright : j'ai mis mes changements de côté (git stash) pour rejouer « sans eux » sans avoir lu le test (marqué test.fail, échec attendu) ; en plus la base de test avait déjà la nouvelle migration, donc l'ancien code ne pouvait pas tourner. Lire le test en échec avant d'agir, et ne pas comparer avec l'ancien code après une migration.
