@@ -6,6 +6,10 @@
     "commit": "",
     "pr": ""
   },
+  "permissions": {
+    "defaultMode": "auto",
+    "allow": []
+  },
   "model": "opus",
   "hooks": {
     "SessionStart": [
@@ -54,6 +58,6 @@
   },
   "tui": "fullscreen",
   "theme": "dark",
-  "agentPushNotifEnabled": true,
-  "remoteControlAtStartup": true
+  "remoteControlAtStartup": true,
+  "agentPushNotifEnabled": true
 }
