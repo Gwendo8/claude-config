@@ -5,6 +5,7 @@ Une ligne par erreur vue une fois. Quand une erreur revient, elle passe dans
 Format : - date | projet | mots-clés | ce qui s'est passé
 
 ## Git
+- 2026-12-17 | Platine | commit, découpage, dépendance | Travail découpé en deux commits alors que le premier importait une constante (MAX_PLATINE) créée seulement dans le second : premier commit cassé s'il est pris seul ; fusionnés avant push. Avant de découper, vérifier que chaque commit tient debout seul (imports compris).
 
 - 2026-12-16 | portfolio | historique, effacer, sauvegarde | `git filter-branch --index-filter` pour sortir des photos de l'historique a aussi effacé les fichiers du disque (filter-branch remet le dossier de travail à jour), puis `reflog expire` + `gc --prune=now` a détruit la copie git ; récupérées par chance dans /private/tmp. Copier les fichiers à part avant toute réécriture d'historique, et vérifier le disque avant de purger.
 
