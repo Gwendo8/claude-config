@@ -5,11 +5,13 @@ Une ligne par erreur vue une fois. Quand une erreur revient, elle passe dans
 Format : - date | projet | mots-clés | ce qui s'est passé
 
 ## Git
+- 2026-12-17 | ia | hook, commit automatique, nouveau fichier | la règle « déplacer le vieux journal vers JOURNAL.md » (commit 0d1e97b) a créé un nouveau fichier sans l'ajouter au `git add` du pre-commit de projet-sync.sh : JOURNAL.md restait hors du commit ; une règle qui crée un fichier se vérifie jusqu'au commit qui l'emporte
 - 2026-12-17 | Platine | commit, découpage, dépendance | Travail découpé en deux commits alors que le premier importait une constante (MAX_PLATINE) créée seulement dans le second : premier commit cassé s'il est pris seul ; fusionnés avant push. Avant de découper, vérifier que chaque commit tient debout seul (imports compris).
 
 - 2026-12-16 | portfolio | historique, effacer, sauvegarde | `git filter-branch --index-filter` pour sortir des photos de l'historique a aussi effacé les fichiers du disque (filter-branch remet le dossier de travail à jour), puis `reflog expire` + `gc --prune=now` a détruit la copie git ; récupérées par chance dans /private/tmp. Copier les fichiers à part avant toute réécriture d'historique, et vérifier le disque avant de purger.
 
 ## Tests et vérifications
+- 2026-12-17 | ia | mesure, découpage par titres, chiffre | en mesurant les sections de PROJET.md avec awk, la dernière section « ### » courait jusqu'à la fin du fichier (Décisions, Pièges compris) : j'ai annoncé 62 000 caractères pour une fiche qui en faisait 4 000 ; relire un chiffre qui sort du lot avant de l'annoncer
 - 2026-12-16 | platine | tests, échec, git stash, migration | Un ✘ dans un résultat Playwright : j'ai mis mes changements de côté (git stash) pour rejouer « sans eux » sans avoir lu le test (marqué test.fail, échec attendu) ; en plus la base de test avait déjà la nouvelle migration, donc l'ancien code ne pouvait pas tourner. Lire le test en échec avant d'agir, et ne pas comparer avec l'ancien code après une migration.
 - 2026-12-14 | Minuit | vérification visuelle, livraison | 3 maquettes annoncées avant de les avoir vues (navigateur bloqué) : la capture a ensuite montré deux étiquettes qui se chevauchent en version ordinateur. Obtenir le moyen de vérifier avant d'annoncer, pas après.
 - 2026-11-26 | serveur-maison (Proxmox) | vérification, pgrep, attente | attendu la fin d'une construction Docker avec `pgrep -f "docker compose build"` lancé par SSH : la commande se trouvait elle-même (le texte cherché est dans sa propre ligne de commande), donc « encore en cours » alors que c'était fini ; deux fois le même jour (ma boucle de suivi bloquée). Attendre un processus par son PID ou par un fichier témoin, pas par pgrep -f sur un texte présent dans la commande.
