@@ -8,3 +8,4 @@
 - [Import Spotify : on garde le CSV](import-spotify-reste-csv.md) — API Spotify écartée (pas de Premium, 5 utilisateurs max), confirmé le 2026-11-28
 - [Import Apple Music par raccourci](import-apple-music-raccourci.md) — fait et essayé avec succès le 2026-11-30 : raccourci iPhone, format titre|artistes|album|m:ss vérifié, nom saisi dans Platine (option A)
 - [Suivi cache iPhone et guide](suivi-cache-iphone-guide.md) — cache sw.js corrigé et confirmé le 2026-12-09 ; reste l'étape du guide Proxmox
+- [Plugin ia-kit lu en local](plugin-ia-kit-local.md) — ia-kit tourne depuis ~/Documents/ia : jamais de « mets à jour le plugin »
