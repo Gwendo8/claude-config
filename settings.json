@@ -99,6 +99,12 @@
     },
     {
       "serverName": "claude.ai ElevenLabs"
+    },
+    {
+      "serverName": "claude.ai Brevo"
+    },
+    {
+      "serverName": "claude.ai Figma"
     }
   ]
 }
