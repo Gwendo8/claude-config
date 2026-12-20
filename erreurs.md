@@ -58,6 +58,8 @@ Format : - date | projet | mots-clés | ce qui s'est passé
 - 2026-12-18 | Platine | plugin ia-kit, rappel inutile, déjà dit | rappel « mets à jour le plugin sur ton Mac » redonné alors que ia-kit tourne directement depuis ~/Documents/ia et qu'on en avait déjà parlé ; noté depuis en mémoire du projet
 - 2026-12-18 | portfolio | journal, PROJET.md, archive | pour garder 10 lignes au journal de PROJET.md, j'ai supprimé la plus ancienne au lieu de la déplacer à la fin de JOURNAL.md (règle projet-md) ; vu grâce au rappel du hook, ligne récupérée dans git et archivée
 
+- 2026-12-20 | portfolio | spécification, design, cohérence | Section infra 3D de DESIGN.md : plein écran « par-dessus tout le site » et « en téléphone, un onglet du menu le ferme » (repris du mini-jeu) écrits ensemble, alors qu'ils s'excluent ; repéré par l'agent front. Relire une règle reprise d'un autre composant au regard des nouvelles.
+
 ## Autre
 - 2026-11-25 | Mijote | agent moins cher, quota, délégation | Retours design PC (12 fichiers, nouveau composant, tests, docs) codés dans la conversation sur Opus au lieu de l'agent front sur Sonnet, alors que la règle « qui fait le travail » confie à l'agent moins cher toute refonte sur plusieurs fichiers ; j'avais sous-estimé le travail (« 5 ou 6 fichiers ») ; relevé par l'utilisatrice.
 - 2026-11-25 | serveur-maison (Proxmox) | réseau, DNS, effet de bord | conseillé de laisser le DNS du conteneur vide (« il reprend celui de l'hôte ») sans tenir compte de Tailscale installé juste avant sur l'hôte (DNS de Tailscale, adresse dans ~/Documents/serveur-maison/NOTES-SERVEUR.md, injoignable du conteneur) ; trouvé par mon test SSH, corrigé avec l'adresse de la box.
