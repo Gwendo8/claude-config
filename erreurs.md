@@ -59,6 +59,7 @@ Format : - date | projet | mots-clés | ce qui s'est passé
 - 2026-12-18 | portfolio | journal, PROJET.md, archive | pour garder 10 lignes au journal de PROJET.md, j'ai supprimé la plus ancienne au lieu de la déplacer à la fin de JOURNAL.md (règle projet-md) ; vu grâce au rappel du hook, ligne récupérée dans git et archivée
 
 - 2026-12-20 | portfolio | spécification, design, cohérence | Section infra 3D de DESIGN.md : plein écran « par-dessus tout le site » et « en téléphone, un onglet du menu le ferme » (repris du mini-jeu) écrits ensemble, alors qu'ils s'excluent ; repéré par l'agent front. Relire une règle reprise d'un autre composant au regard des nouvelles.
+- 2026-12-20 | portfolio | choix du modèle, petite demande, quota | Petite correction (z-index de la bulle Contact) faite sur Opus sans signaler en une phrase à la fin que Sonnet suffisait, comme le demande « Choix du modèle » ; relevé par l'utilisatrice.
 
 ## Autre
 - 2026-11-25 | Mijote | agent moins cher, quota, délégation | Retours design PC (12 fichiers, nouveau composant, tests, docs) codés dans la conversation sur Opus au lieu de l'agent front sur Sonnet, alors que la règle « qui fait le travail » confie à l'agent moins cher toute refonte sur plusieurs fichiers ; j'avais sous-estimé le travail (« 5 ou 6 fichiers ») ; relevé par l'utilisatrice.
