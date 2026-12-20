@@ -1,1 +1,2 @@
 - [Tennis de table à haut niveau](ping-haut-niveau.md) — à représenter dans le portfolio
+- [Variantes plutôt que captures](variantes-plutot-que-captures.md) — en design, montrer des variantes jouables, pas des captures d'inspiration
