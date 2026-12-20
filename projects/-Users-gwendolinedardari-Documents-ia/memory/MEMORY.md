@@ -11,4 +11,5 @@
 ## Sécurité
 - [MCP pgadmin : avant la prod](mcp-pgadmin-avant-prod.md) — compte lecture seule + masquage des colonnes sensibles avant tout serveur distant
 - [Test Windows à faire](test-windows-path.md) — lanceurs node.sh / path.sh jamais testés sous Windows, rappeler le test
+- [Codex : perso seulement](codex-perso-seulement.md) — Codex (OpenAI) jamais sur le code ou les données de l'employeur
 - [Privé entreprise](prive-entreprise.md) — fichier local au Mac (non synchronisé) : détails liés à l'employeur
