@@ -11,6 +11,10 @@
     "defaultMode": "auto"
   },
   "model": "opus",
+  "statusLine": {
+    "type": "command",
+    "command": "sh \"$HOME/.claude/outils/barre-etat.sh\""
+  },
   "hooks": {
     "SessionStart": [
       {
