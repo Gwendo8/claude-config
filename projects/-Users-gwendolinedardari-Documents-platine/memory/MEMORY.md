@@ -9,3 +9,4 @@
 - [Import Apple Music par raccourci](import-apple-music-raccourci.md) — fait et essayé avec succès le 2026-11-30 : raccourci iPhone, format titre|artistes|album|m:ss vérifié, nom saisi dans Platine (option A)
 - [Suivi cache iPhone et guide](suivi-cache-iphone-guide.md) — cache sw.js corrigé et confirmé le 2026-12-09 ; reste l'étape du guide Proxmox
 - [Plugin ia-kit lu en local](plugin-ia-kit-local.md) — ia-kit tourne depuis ~/Documents/ia : jamais de « mets à jour le plugin »
+- [Agrandir le disque prod](agrandir-disque-prod.md) — limite Platine à 55 Go (2026-12-22) ; disque prod 80→120 Go gardé pour plus tard, à rappeler près de 55 Go

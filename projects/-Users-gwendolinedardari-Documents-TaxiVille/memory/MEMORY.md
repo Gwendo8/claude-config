@@ -1,1 +1,2 @@
 - [Essais sans fenêtre](essais-sans-fenetre.md) — tester le jeu en --headless, demander avant d'ouvrir une fenêtre
+- [Dépôt git du jeu](depot-git-du-jeu.md) — commit à chaque étape dans TaxiVille, push par Gwendoline
