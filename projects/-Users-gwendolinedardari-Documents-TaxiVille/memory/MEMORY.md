@@ -1,0 +1,1 @@
+- [Essais sans fenêtre](essais-sans-fenetre.md) — tester le jeu en --headless, demander avant d'ouvrir une fenêtre
