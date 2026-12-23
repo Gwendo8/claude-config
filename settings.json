@@ -87,7 +87,8 @@
     "impeccable@impeccable": true,
     "frontend-design@anthropic-plugin-directory": true,
     "legal@synced": false,
-    "data@synced": false
+    "data@synced": false,
+    "jeu-kit@gwendo8": true
   },
   "extraKnownMarketplaces": {
     "claude-code-plugins": {
