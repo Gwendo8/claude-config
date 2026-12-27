@@ -11,6 +11,7 @@ Format : - date | projet | mots-clés | ce qui s'est passé
 - 2026-12-16 | portfolio | historique, effacer, sauvegarde | `git filter-branch --index-filter` pour sortir des photos de l'historique a aussi effacé les fichiers du disque (filter-branch remet le dossier de travail à jour), puis `reflog expire` + `gc --prune=now` a détruit la copie git ; récupérées par chance dans /private/tmp. Copier les fichiers à part avant toute réécriture d'historique, et vérifier le disque avant de purger.
 
 ## Tests et vérifications
+- 2026-12-28 | Taxi Ville | tests, compte attendu, script de lancement | nombre d'essais attendu mal compté (66 au lieu de 65) dans un script : 8 minutes d'essais relancées pour rien ; faire compter la liste par le script au lieu d'écrire le nombre à la main
 - 2026-12-22 | jeu de taxi | tests, fenêtre au premier plan | des essais avec fenêtre passaient devant le travail de l'utilisatrice : tester sans fenêtre, et demander si le Mac est libre avant d'en ouvrir une
 - 2026-12-17 | ia | mesure, découpage par titres, chiffre | en mesurant les sections de PROJET.md avec awk, la dernière section « ### » courait jusqu'à la fin du fichier (Décisions, Pièges compris) : j'ai annoncé 62 000 caractères pour une fiche qui en faisait 4 000 ; relire un chiffre qui sort du lot avant de l'annoncer
 - 2026-12-16 | platine | tests, échec, git stash, migration | Un ✘ dans un résultat Playwright : j'ai mis mes changements de côté (git stash) pour rejouer « sans eux » sans avoir lu le test (marqué test.fail, échec attendu) ; en plus la base de test avait déjà la nouvelle migration, donc l'ancien code ne pouvait pas tourner. Lire le test en échec avant d'agir, et ne pas comparer avec l'ancien code après une migration.
@@ -24,7 +25,7 @@ Format : - date | projet | mots-clés | ce qui s'est passé
 - 2026-11-13 | platine | tests, commit, enchaînement | J'ai enchaîné `npm test ; git commit` avec « ; » : un test (instable, sans lien) a échoué et le commit est parti quand même ; enchaîner avec « && » ou vérifier le résultat des tests avant de commiter.
 - 2026-11-22 | Mijote | tests, données de test, supposition | test écrit avec la donnée `skyr` prise pour une idée de plat d'après son nom, alors que c'était un aliment ; test en échec, corrigé après lecture des données du fichier
 - 2026-12-16 | platine | mesure, fichier de session, ls -t | Pour mesurer le contexte de la conversation, j'ai pris le fichier de session le plus récent (`ls -t | head -1`) : c'était celui d'une autre conversation ouverte en même temps ; chiffre annoncé (200 000) faux, vu au test du hook. Prendre le fichier par l'identifiant de la session, pas par la date.
-- 2026-12-27 | TaxiVille | autorisations, script, vrai usage | filtre d'autorisations de lots/lot.py testé sur des exemples inventés, pas sur les commandes déjà lancées dans la vraie discussion : trois corrections de suite (copies d'essai dans /tmp, écriture dans /tmp, faute de frappe prise pour un refus)
+- 2026-12-27 | TaxiVille | autorisations, script, vrai usage | filtre d'autorisations de lots/lot.py testé sur des exemples inventés, pas sur les commandes déjà lancées dans la vraie discussion : trois corrections de suite (copies d'essai dans /tmp, écriture dans /tmp, faute de frappe prise pour un refus), puis une quatrième le 28 (mot « rm » dans un dessin pris pour la commande)
 
 ## Base de données
 
