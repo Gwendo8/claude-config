@@ -24,6 +24,7 @@ Format : - date | projet | mots-clés | ce qui s'est passé
 - 2026-11-13 | platine | tests, commit, enchaînement | J'ai enchaîné `npm test ; git commit` avec « ; » : un test (instable, sans lien) a échoué et le commit est parti quand même ; enchaîner avec « && » ou vérifier le résultat des tests avant de commiter.
 - 2026-11-22 | Mijote | tests, données de test, supposition | test écrit avec la donnée `skyr` prise pour une idée de plat d'après son nom, alors que c'était un aliment ; test en échec, corrigé après lecture des données du fichier
 - 2026-12-16 | platine | mesure, fichier de session, ls -t | Pour mesurer le contexte de la conversation, j'ai pris le fichier de session le plus récent (`ls -t | head -1`) : c'était celui d'une autre conversation ouverte en même temps ; chiffre annoncé (200 000) faux, vu au test du hook. Prendre le fichier par l'identifiant de la session, pas par la date.
+- 2026-12-27 | TaxiVille | autorisations, script, vrai usage | filtre d'autorisations de lots/lot.py testé sur des exemples inventés, pas sur les commandes déjà lancées dans la vraie discussion : trois corrections de suite (copies d'essai dans /tmp, écriture dans /tmp, faute de frappe prise pour un refus)
 
 ## Base de données
 
