@@ -1,10 +1,10 @@
 ---
 name: radars-cartes-choix
-description: Radars signalés sur les cartes et le GPS, trois propositions en images, choix de Gwendoline attendu
+description: Radars sur les cartes et le GPS, version 2 (panneau de vitesse) choisie par Gwendoline, à ajouter au jeu après le tunnel
 metadata:
   type: project
 ---
 
-Le 31 décembre 2026, trois maquettes faites dans `TaxiVille_suite/sources_radars/` (`proposition_1.jpg` pastille, `_2` panneau de vitesse, `_3` bout de rue), branche `claude/project-thread-f1edd1`, copie de travail `telechargements/copie_radars`. Rien n'est dans le jeu. Alerte prévue dès 200 m au lieu de 70 (choix de Claude, pas encore confirmé par elle).
-**Why:** elle choisit toujours le visuel en images avant l'intégration.
-**How to apply:** attendre son choix, puis attendre que le tunnel et les corrections soient sur `main`, récupérer, coder avec credit.py, tester. Outil : [[outil-credit]].
+Le 31 décembre 2026, Gwendoline a choisi la version 2, le panneau de vitesse (confirmé par elle) : `TaxiVille_suite/sources_radars/proposition_2.jpg`, branche `claude/project-thread-f1edd1`. Alerte dès 200 m ; petite carte et GPS : seulement les radars de son sens. Code confié à credit.py le même jour, dans `telechargements/copie_radars`, pas encore dans le jeu.
+**Why:** elle veut l'ajout au jeu seulement une fois le tunnel et les corrections sur `main`.
+**How to apply:** attendre `main`, récupérer, retester, puis ajouter. Outil : [[outil-credit]].

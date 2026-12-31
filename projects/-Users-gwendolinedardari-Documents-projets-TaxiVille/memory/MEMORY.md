@@ -1,3 +1,3 @@
 - [Tunnel de la Montagne](tunnel-montagne-entree-roche.md) — entrée dans la roche choisie, à construire
 - [Outil de crédits](outil-credit.md) — dépense notée en direct, `--solde`, dépense du tunnel estimée
-- [Radars sur les cartes](radars-cartes-choix.md) — trois propositions en images, choix attendu, puis intégrer après le tunnel
+- [Radars sur les cartes](radars-cartes-choix.md) — version 2 choisie, codée à part, à ajouter au jeu après le tunnel
