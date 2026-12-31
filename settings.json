@@ -10,7 +10,7 @@
     "allow": [],
     "defaultMode": "auto"
   },
-  "model": "sonnet",
+  "model": "opus",
   "deniedMcpServers": [
     {
       "serverName": "claude.ai Microsoft Learn"

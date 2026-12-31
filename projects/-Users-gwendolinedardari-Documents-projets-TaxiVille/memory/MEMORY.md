@@ -1,5 +1,5 @@
 - [Tunnel de la Montagne](tunnel-montagne-entree-roche.md) — entrée dans la roche choisie, à construire
 - [Outil de crédits](outil-credit.md) — dépense notée en direct, `--solde`, dépense du tunnel estimée
-- [Radars sur les cartes](radars-cartes-choix.md) — version 2 choisie, codée à part, à ajouter au jeu après le tunnel
+- [Radars sur les cartes](radars-cartes-choix.md) — version 2 dans le jeu en local, push avec le tunnel
 - [Neige et saisons](neige-saisons-images.md) — premières images montrées, avis attendu, copie de travail à part
 - [Brumevik](brumevik-preparation.md) — bâtiments allégés prêts, plan 3 (l'île) choisi, pas dans le jeu
