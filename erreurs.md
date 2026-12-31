@@ -27,6 +27,7 @@ Format : - date | projet | mots-clés | ce qui s'est passé
 - 2026-12-16 | platine | mesure, fichier de session, ls -t | Pour mesurer le contexte de la conversation, j'ai pris le fichier de session le plus récent (`ls -t | head -1`) : c'était celui d'une autre conversation ouverte en même temps ; chiffre annoncé (200 000) faux, vu au test du hook. Prendre le fichier par l'identifiant de la session, pas par la date.
 - 2026-12-27 | TaxiVille | autorisations, script, vrai usage | filtre d'autorisations de lots/lot.py testé sur des exemples inventés, pas sur les commandes déjà lancées dans la vraie discussion : trois corrections de suite (copies d'essai dans /tmp, écriture dans /tmp, faute de frappe prise pour un refus), puis une quatrième le 28 (mot « rm » dans un dessin pris pour la commande)
 - 2026-12-28 | Taxi Ville | tests, placement au hasard, collision | deux pins tirés au sort poussaient sur l'autoroute et aucun pin n'arrêtait le taxi, vus par l'utilisatrice en jouant ; tout décor placé au hasard se contrôle par un essai (jamais sur la route, solide)
+- 2026-12-31 | Platine | liste tronquée, API externe, chiffre rond | « 101 titres » noté comme la liste complète d'un artiste alors que c'était la première page de 100 et le bouton « suite » ; un total proche d'un chiffre rond se vérifie en demandant la page suivante
 
 ## Base de données
 
