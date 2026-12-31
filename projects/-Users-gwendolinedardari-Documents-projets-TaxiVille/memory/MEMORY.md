@@ -1,6 +1,6 @@
-- [Tunnel de la Montagne](tunnel-montagne-entree-roche.md) — entrée dans la roche choisie, à construire
+- [Tunnel de la Montagne](tunnel-montagne-entree-roche.md) — construit, design validé, à valider en jouant
 - [Outil de crédits](outil-credit.md) — dépense notée en direct, `--solde`, dépense du tunnel estimée
 - [Radars sur les cartes](radars-cartes-choix.md) — version 2 dans le jeu en local, push avec le tunnel
-- [Neige et saisons](neige-saisons-images.md) — trois saisons validées, hiver refait à valider, copie de travail à part
+- [Neige et saisons](neige-saisons-images.md) — trois saisons validées, troisième hiver à valider, techniques à noter si ça lui plaît
 - [Brumevik](brumevik-preparation.md) — bâtiments allégés prêts, plan 3 (l'île) choisi, pas dans le jeu
 - [Première maison](maison-premier-modele.md) — trois logements gardés en images, boutique en attente de son « lance »
