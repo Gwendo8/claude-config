@@ -3,4 +3,4 @@
 - [Radars sur les cartes](radars-cartes-choix.md) — version 2 dans le jeu en local, push avec le tunnel
 - [Neige et saisons](neige-saisons-images.md) — trois saisons validées, hiver refait à valider, copie de travail à part
 - [Brumevik](brumevik-preparation.md) — bâtiments allégés prêts, plan 3 (l'île) choisi, pas dans le jeu
-- [Première maison](maison-premier-modele.md) — acceptée en images, variantes ou boutique à décider
+- [Première maison](maison-premier-modele.md) — trois logements gardés en images, boutique en attente de son « lance »
