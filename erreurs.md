@@ -28,6 +28,7 @@ Format : - date | projet | mots-clés | ce qui s'est passé
 - 2026-12-27 | TaxiVille | autorisations, script, vrai usage | filtre d'autorisations de lots/lot.py testé sur des exemples inventés, pas sur les commandes déjà lancées dans la vraie discussion : trois corrections de suite (copies d'essai dans /tmp, écriture dans /tmp, faute de frappe prise pour un refus), puis une quatrième le 28 (mot « rm » dans un dessin pris pour la commande)
 - 2026-12-28 | Taxi Ville | tests, placement au hasard, collision | deux pins tirés au sort poussaient sur l'autoroute et aucun pin n'arrêtait le taxi, vus par l'utilisatrice en jouant ; tout décor placé au hasard se contrôle par un essai (jamais sur la route, solide)
 - 2026-12-31 | Platine | liste tronquée, API externe, chiffre rond | « 101 titres » noté comme la liste complète d'un artiste alors que c'était la première page de 100 et le bouton « suite » ; un total proche d'un chiffre rond se vérifie en demandant la page suivante
+- 2027-01-01 | Mijote (refonte) | contraste, aperçu, design, mode sombre | aperçu `24-lumiere-et-couleur.html` montré et validé avec quatre contrastes trop faibles (focus sur le ciel, ligne choisie en sombre, texte gris des écrans vides, onglets sur une photo), mesurés seulement en écrivant DESIGN.md. Mesurer chaque texte sur chacun de ses fonds (dégradé, verre, photo), clair et sombre, avant de montrer l'aperçu.
 
 ## Base de données
 
