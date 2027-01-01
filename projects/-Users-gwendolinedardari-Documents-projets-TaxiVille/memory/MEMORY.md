@@ -1,6 +1,6 @@
 - [Tunnel de la Montagne](tunnel-montagne-entree-roche.md) — construit, design validé, à valider en jouant
 - [Outil de crédits](outil-credit.md) — dépense notée en direct, `--solde`, dépense du tunnel estimée
 - [Radars sur les cartes](radars-cartes-choix.md) — version 2 dans le jeu en local, push avec le tunnel
-- [Neige et saisons](neige-saisons-images.md) — quatre saisons validées, méthode des visuels réalistes, effet de vitesse voulu partout, rien dans le jeu
-- [Brumevik](brumevik-preparation.md) — route dans le jeu, ville à installer (plan 3, sol B), deux essais instables à corriger
+- [Neige et saisons](neige-saisons-images.md) — validées en images, mise dans le jeu en pause à sa demande, aucun code écrit
+- [Brumevik](brumevik-preparation.md) — ville dans le jeu, à valider en jouant ; sapins (2) et roche (A) choisis, en pause à sa demande
 - [Première maison](maison-premier-modele.md) — trois logements dans le jeu, à valider en jouant ; boutique en attente de son « lance »
