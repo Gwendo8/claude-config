@@ -2,5 +2,5 @@
 - [Outil de crédits](outil-credit.md) — dépense notée en direct, `--solde`, dépense du tunnel estimée
 - [Radars sur les cartes](radars-cartes-choix.md) — version 2 dans le jeu en local, push avec le tunnel
 - [Neige et saisons](neige-saisons-images.md) — quatre saisons validées, méthode des visuels réalistes, effet de vitesse voulu partout, rien dans le jeu
-- [Brumevik](brumevik-preparation.md) — bâtiments allégés prêts, plan 3 (l'île) choisi, pas dans le jeu
+- [Brumevik](brumevik-preparation.md) — route dans le jeu, ville à installer (plan 3, sol B), deux essais instables à corriger
 - [Première maison](maison-premier-modele.md) — trois logements allégés, à installer après la route de Brumevik, boutique en attente de son « lance »

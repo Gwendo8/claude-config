@@ -9,3 +9,7 @@ Au 31 décembre 2026 (vérifié dans `TaxiVille_suite/sources_brumevik/`) : dix 
 
 **Why:** elle choisit en images avant toute installation ; Brumevik s'installe après le tunnel, les corrections et les routes entre les villes.
 **How to apply:** mode d'emploi et reste à faire dans le `LISEZMOI.md` du dossier. Les pavés, quais, ponts et eau sont à fabriquer pour le jeu. Dépenses : voir [[outil-credit]].
+
+**Route vers Brumevik (1er janvier 2027, vérifié par les essais et `git log`)** : dans le jeu et sur GitHub (commit e24635a), jamais vue en jouant. La ville reste à installer, après les logements et l'effet de vitesse. Détails : CLAUDE.md du jeu, « Route vers Brumevik ».
+
+Essais qui ratent de temps en temps, à corriger plus tard : `calanza_8` (l'écart entre la distance annoncée et celle du GPS dépasse 300 m selon la destination ; ratait déjà avant la route, vérifié sur 9db066a) et `renverser_4` (un passant resté à 0,88 m sur un banc, une fois ; pas revu en relançant, sans doute sans lien avec la route, supposé).
