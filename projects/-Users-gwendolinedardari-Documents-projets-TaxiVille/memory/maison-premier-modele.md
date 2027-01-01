@@ -17,3 +17,5 @@ Maison de ville à Auremont (`TaxiVille_suite/sources_maison/`, images et script
 Intérieurs légers corrigés et commités en local (2efeb3d). L'installation attend le signal du coordinateur (gare et effet de vitesse d'abord). credit.py --commandes est bloqué par le mode automatique quand Claude le lance : Gwendoline colle la commande elle-même dans son Terminal.
 
 Installation lancée le 1er janvier 2027 à 11 h 20 dans `telechargements/copie_logements` (consigne : `consigne_logements.txt`). Le coordinateur a demandé de garder les prix proposés. credit.py a pu être lancé par Claude après une phrase écrite par Gwendoline dans le fil même, nommant l'outil, l'option, le budget et le dossier : un accord relayé d'une autre discussion ne suffisait pas.
+
+Installés dans le jeu et poussés sur main le 1er janvier 2027 (commits 2b6a109 et 3a9e163, vérifié par git). Coût 3,11 $ (2,79 + 0,32). Jamais vus en image dans le jeu : à valider par Gwendoline. La copie `telechargements/copie_logements` (à moi) peut être effacée une fois validé.
